@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Owners</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">PetCare <span>+</span></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="owners.html" class="active">Owners</a>
+        <a href="pets.html">Pets</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="medical-records.html">Medical Records</a>
+    </nav>
+</header>
+
+<section class="welcome">
+    <h2>Pet Owner Management</h2>
+    <p>Register and manage pet owner information.</p>
+</section>
+
+<section class="service-card" style="width: 90%; max-width: 650px; margin: 20px auto;">
+    <h3>Add Pet Owner</h3>
+
+    <form id="ownerForm">
+        <input type="text" name="name" placeholder="Owner Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <textarea name="address" placeholder="Address" required></textarea>
+
+        <button type="submit" class="btn">Add Owner</button>
+    </form>
+</section>
+
+<section class="welcome">
+    <h2>Registered Owners</h2>
+    <div id="ownerList">Owner records will appear here.</div>
+</section>
+
+<footer>
+    <p>© 2026 Pet Care Management System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+node app.js

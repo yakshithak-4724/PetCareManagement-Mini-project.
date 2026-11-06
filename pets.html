@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">PetCare <span>+</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="owners.html">Owners</a>
+        <a href="pets.html" class="active">Pets</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="medical-records.html">Medical Records</a>
+    </nav>
+</header>
+
+<section class="welcome">
+    <h2>Pet Management</h2>
+    <p>Register and manage your lovely pets.</p>
+</section>
+
+<section class="service-card form-card">
+    <h3>Add New Pet</h3>
+
+    <form id="petForm">
+        <input type="number" name="owner_id"
+            placeholder="Owner ID" required>
+
+        <input type="text" name="pet_name"
+            placeholder="Pet Name" required>
+
+        <select name="species" required>
+            <option value="">Select Species</option>
+            <option>Dog</option>
+            <option>Cat</option>
+            <option>Bird</option>
+            <option>Rabbit</option>
+            <option>Other</option>
+        </select>
+
+        <input type="text" name="breed"
+            placeholder="Breed" required>
+
+        <input type="number" name="age"
+            placeholder="Age in years" min="0" required>
+
+        <button class="btn" type="submit">Add Pet</button>
+    </form>
+</section>
+
+<section class="welcome">
+    <h2>Registered Pets</h2>
+    <div id="petList">Pet records will appear here.</div>
+</section>
+
+<footer>
+    <p>© 2026 Pet Care Management System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

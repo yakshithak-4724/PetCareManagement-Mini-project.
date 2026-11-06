@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Medical Records</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">PetCare <span>+</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="owners.html">Owners</a>
+        <a href="pets.html">Pets</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="medical-records.html" class="active">Medical Records</a>
+    </nav>
+</header>
+
+<section class="welcome">
+    <h2>Pet Medical Records</h2>
+    <p>Maintain your pets' health history and treatment details.</p>
+</section>
+
+<section class="service-card form-card">
+    <h3>Add Medical Record</h3>
+
+    <form id="medicalForm">
+        <input type="number" name="pet_id"
+            placeholder="Pet ID" required>
+
+        <input type="date" name="visit_date" required>
+
+        <input type="text" name="diagnosis"
+            placeholder="Diagnosis" required>
+
+        <input type="text" name="treatment"
+            placeholder="Treatment" required>
+
+        <textarea name="notes"
+            placeholder="Additional Notes"></textarea>
+
+        <button class="btn" type="submit">Save Medical Record</button>
+    </form>
+</section>
+
+<section class="welcome">
+    <h2>Medical History</h2>
+    <div id="medicalList">
+        Medical records will appear here.
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Pet Care Management System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

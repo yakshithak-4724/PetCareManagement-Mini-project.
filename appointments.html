@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Appointments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">PetCare <span>+</span></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="owners.html">Owners</a>
+        <a href="pets.html">Pets</a>
+        <a href="appointments.html" class="active">Appointments</a>
+        <a href="medical-records.html">Medical Records</a>
+    </nav>
+</header>
+
+<section class="welcome">
+    <h2>Veterinary Appointments</h2>
+    <p>Schedule and manage veterinary visits.</p>
+</section>
+
+<section class="service-card form-card">
+    <h3>Book Appointment</h3>
+
+    <form id="appointmentForm">
+        <input type="number" name="pet_id"
+            placeholder="Pet ID" required>
+
+        <input type="text" name="doctor_name"
+            placeholder="Doctor Name" required>
+
+        <input type="date" name="appointment_date" required>
+
+        <textarea name="reason"
+            placeholder="Reason for Appointment" required></textarea>
+
+        <select name="status" required>
+            <option value="">Select Status</option>
+            <option>Scheduled</option>
+            <option>Completed</option>
+            <option>Cancelled</option>
+        </select>
+
+        <button class="btn" type="submit">Book Appointment</button>
+    </form>
+</section>
+
+<section class="welcome">
+    <h2>Appointment Details</h2>
+    <div id="appointmentList">
+        Appointment records will appear here.
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Pet Care Management System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
